@@ -1,46 +1,40 @@
 # Personal Brand Website
 
-Raghda Medhat Ali's career portfolio, branded as **The FP&A Engineer**: one editorial page with experience, projects, skills, education and a CV download, plus a hand-painted animation made in code.
+The landing page for **Raghda Ali · Finance systems for startups**: FP&A and finance automation for startup founders in the Gulf. One page that sells five services and ends in a "Book a call" button (Calendly).
 
-The animation engine is [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) by John Heibel (MIT): Clawd, a character kit for [p5.js](https://p5js.org) and [p5.brush](https://github.com/acamposuribe/p5.brush), and a headless renderer that turns a scene into an MP4. This repo recreates that kit and adds the website on top of it.
+Tagline: *Finance that runs. So you can build.* Style: Swiss precision (black, white, one Signal Red, Archivo + Inter).
+
+The repo also keeps the animation kit from [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) by John Heibel (MIT). The new landing page doesn't use it.
 
 
 ## What's here
 
 | path | what it is |
 |---|---|
-| [site/](site/) | **The website.** Plain HTML and CSS, no build step. This folder is what gets published. |
-| [site/index.html](site/index.html) | All the page content. Search for `EDIT:` to find what to personalise. |
+| [site/](site/) | **The website.** Plain HTML, CSS and a few lines of JS, no build step. This folder is what gets published. |
+| [site/index.html](site/index.html) | All the page content. Search for `EDIT:` and `YOUR-` to find what to personalise. |
 | [site/styles.css](site/styles.css) | The look, built from the brand tokens in BRAND.md. |
-| [BRAND.md](BRAND.md) | **The brand identity**: positioning, logo, colour, type, imagery, voice and how to apply it to LinkedIn, slides and email. |
+| [site/main.js](site/main.js) | Footer year and a gentle fade-in as sections scroll into view (off for "reduce motion"). |
+| [BRAND.md](BRAND.md) | **The brand identity**: positioning, logo, colour, type, layout, voice and how to apply it to LinkedIn, proposals and email. |
 | [site/brand.html](site/brand.html) | A one-page visual brand board (open `/brand.html` on the site). |
-| [site/assets/brand/](site/assets/brand/) | Logo files: mark, reversed mark and wordmark (SVG). |
-| [site/assets/](site/assets/) | The painted video, its poster frame and the favicon. |
-| [site/effects.js](site/effects.js) | All the page motion: GSAP intro and scroll effects, Lenis smooth scrolling, and a vanilla port of React Bits' SplitText. |
-| [site/vendor/](site/vendor/) | GSAP (+ ScrollTrigger, SplitText) and Lenis, copied from npm by `npm run vendor`, so the site needs no CDN. |
+| [site/assets/brand/](site/assets/brand/) | Logo files: wordmark, reversed wordmark, mark and light mark (SVG, letters outlined). |
 | [tools/deslop.py](tools/deslop.py) | SlopMonster's copy checker. `npm run slop` scores the site's text for AI-writing tells; GitHub runs it on every push. |
-| [src/scenes/hero.js](src/scenes/hero.js) | The hero animation, "Growing": Clawd waters bar-chart seedlings into a rising chart. Storyboard in [STORYBOARD.md](STORYBOARD.md). |
-| [ANIMATION_GUIDE.md](ANIMATION_GUIDE.md) | The kit's rules, workflow and full API, for making or changing animations. |
-| [src/](src/) | The animation engine: Clawd ([clawd.js](src/clawd.js)), painting and timing ([core.js](src/core.js)), shots ([timeline.js](src/timeline.js)) |
-| [render.mjs](render.mjs) | Headless renderer: contact sheets, stills, MP4 |
-| [studio.html](studio.html) | Open in Chrome to scrub the animation |
 | [serve.mjs](serve.mjs) | Local preview server for the site |
 | [.github/workflows/pages.yml](.github/workflows/pages.yml) | Publishes `site/` to GitHub Pages |
+| [src/](src/), [render.mjs](render.mjs), [studio.html](studio.html), [ANIMATION_GUIDE.md](ANIMATION_GUIDE.md) | The animation kit (not used by the landing page) |
 
-## Edit the website
+## Before you publish
 
-1. Open [site/index.html](site/index.html) and replace everything marked `EDIT:` and every `[bracketed placeholder]`: your summary, roles, projects, skills, education, links and email.
-   Save your CV as `site/assets/Raghda-Medhat-Ali-CV.pdf` so the Download CV buttons work.
-2. Preview it: `npm run site`, then open http://localhost:8080.
+Open [site/index.html](site/index.html) and:
 
-## Motion and copy checks
+1. **Replace the example results.** Every figure marked `data-example` ($3M, 10→3, 40 h, 18 mo) is made up. Put in real results, then delete `class="has-examples"` from `<body>` to remove the red draft banner.
+2. **Add your Calendly link** in place of every `https://calendly.com/YOUR-LINK`.
+3. **Add your email and LinkedIn** (`YOUR-EMAIL`, `YOUR-HANDLE`).
+4. **Fill the About section**: years, industries, city, languages (the `[bracketed]` text).
+5. **Add your photo** as `site/assets/photo.jpg` (portrait, at least 800 × 1000 px). Until then a grey placeholder shows.
+6. Check the tools listed in the FAQ match the ones you use.
 
-- **GSAP** ([greensock/GSAP](https://github.com/greensock/GSAP)) runs the name intro, word-by-word statements, sections easing in and the project illustrations drawing themselves.
-- **Lenis** ([darkroomengineering/lenis](https://github.com/darkroomengineering/lenis)) gives the page smooth scrolling, synced with GSAP's ScrollTrigger.
-- **React Bits** ([DavidHDev/react-bits](https://github.com/DavidHDev/react-bits)) components are React, and this site is plain HTML, so `effects.js` ports its SplitText text reveal to vanilla JS with GSAP. Their licence notice is kept at the top of the file.
-- **SlopMonster** ([ItsssssJack/SlopMonster](https://github.com/ItsssssJack/SlopMonster)) checks the visible copy for AI-writing patterns. Run `npm run slop` after editing the text.
-
-Visitors who turn on "reduce motion" get the plain, static page.
+Preview: `npm run site`, then open http://localhost:8080. Check the copy: `npm run slop`.
 
 ## Publish it (GitHub Pages)
 
@@ -71,7 +65,4 @@ This repo adds a `--lite` flag to the renderer (and `?lite` to studio.html). It 
 ## Credits
 
 - Animation kit: [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) © 2026 John Heibel, MIT licence (see [LICENSE](LICENSE)). Built on p5.js and p5.brush.
-- [GSAP](https://gsap.com) © GreenSock, under its [standard no-charge licence](https://gsap.com/standard-license).
-- [Lenis](https://github.com/darkroomengineering/lenis) © darkroom.engineering, MIT licence.
-- Effects ported from [React Bits](https://github.com/DavidHDev/react-bits) © 2026 David Haz, MIT + Commons Clause (notice in site/effects.js).
 - Copy checker: [SlopMonster](https://github.com/ItsssssJack/SlopMonster) © 2026 Jack Roberts, MIT licence (tools/SLOPMONSTER_LICENSE).

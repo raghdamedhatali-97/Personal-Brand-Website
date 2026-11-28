@@ -1,14 +1,13 @@
-# Raghda Medhat Ali · The FP&A Engineer
-## Brand identity
+# Raghda Ali · Brand identity
 
-The single source of truth for how the brand looks and sounds: the website, LinkedIn, decks, CV and email.
+The single source of truth for how the brand looks and sounds: website, LinkedIn, proposals, decks and email.
 Bracketed values are yours to confirm.
 
 1. [Brand overview](#1-brand-overview)
 2. [Logo](#2-logo)
 3. [Colour](#3-colour)
 4. [Typography](#4-typography)
-5. [Imagery and illustration](#5-imagery-and-illustration)
+5. [Layout and imagery](#5-layout-and-imagery)
 6. [Voice and tone](#6-voice-and-tone)
 7. [Applications](#7-applications)
 8. [Do's and don'ts](#8-dos-and-donts)
@@ -17,74 +16,75 @@ Bracketed values are yours to confirm.
 
 ## 1. Brand overview
 
-**Positioning.** The FP&A Engineer: finance planning built the way engineers build things, tested, traceable and made to be used.
+**Name.** Raghda Ali, a personal brand. Founders hire a person they trust with their numbers, so the name is the brand. A studio or product name can come later (for example, for the finance automation offer) without a rebrand.
 
-**Mission.** Give leadership teams numbers they can trust and act on the same day.
+**Descriptor.** Finance systems for startups.
 
-**Vision.** A finance function that people come to before they decide, not after.
+**Tagline.** Finance that runs. So you can build.
+
+**Positioning.** FP&A and finance automation for startup founders in the Gulf and MENA. I build finance the way engineers build software: tested, documented, traceable, and made to run every month without me.
+
+**Mission.** Give founders numbers they can raise, hire and spend on, every week.
+
+**Vision.** Every early-stage founder in the region knows their runway as well as they know their product.
 
 **Values**
-- **Rigour.** Every number ties, rolls and traces back to an assumption someone owns.
-- **Clarity.** One headline per slide. If a busy executive can't read it in thirty seconds, it isn't finished.
-- **Generosity.** Share the method. The cheat-code series exists so other analysts get there faster.
+- **Precision.** Every number ties back to an assumption someone owns.
+- **Systems over heroics.** Build it once so it runs every month, not rebuild it every quarter.
+- **Plain answers.** A founder should understand the model in five minutes.
 
-**Personality.** Precise · Warm · Curious · Calm under deadline.
+**Personality.** Sharp · Technical · Direct · Calm.
 
 **Audience**
-- *Primary:* finance leaders, CFOs and founders hiring or working with FP&A.
-- *Secondary:* analysts who follow the cheat-code posts to grow their own craft.
+- *Primary:* startup founders and CEOs, pre-seed to Series B, in Saudi Arabia, the UAE, Egypt and the wider region.
+- *Secondary:* investors and operators who refer founders; finance hires who inherit the system.
 
-**Why this direction.** Finance brands earn trust with navy, deep green, restrained gold and clean, readable type. That is the base here. The editorial serif and the colourful card wall keep it from feeling like a bank: a person, not an institution.
+**Services**
+1. Budgeting & forecasting
+2. Financial models (fundraising, three-statement, unit economics)
+3. Reporting & dashboards
+4. Finance automation (an operating system for the finance function)
+5. Fractional FP&A & training
 
 ---
 
 ## 2. Logo
 
-Files: [`site/assets/brand/`](site/assets/brand/)
+Files: [`site/assets/brand/`](site/assets/brand/). Letters are converted to outlines, so the files need no font installed.
 
 | Version | File | Use |
 |---|---|---|
-| Mark | `mark.svg` | Favicon, avatar, slide corner, social profile |
-| Wordmark | `wordmark.svg` | Website header, CV, email signature |
-| Mark on dark | `mark-reversed.svg` | Navy or dark backgrounds |
+| Wordmark | `wordmark.svg` | Website header, proposals, CV, email signature |
+| Wordmark on dark | `wordmark-reversed.svg` | Ink or red backgrounds |
+| Mark | `mark.svg` | Favicon, LinkedIn avatar, slide corner |
+| Mark, light | `mark-light.svg` | Where an ink square is too heavy |
 
-**The mark** is a spreadsheet cell: a navy rounded square holding a serif **R**, with a gold cursor in the corner, the selected cell where the work happens.
+**The wordmark** is "Raghda Ali" set in Archivo Black (900) with tight tracking, ending in a red square full stop. The full stop is the brand's signature: decisive, finished, nothing left open.
 
-**The wordmark** is the name in Newsreader with *The FP&A Engineer* beneath it in small caps.
+**The mark** is an ink square with a white R and the same red square.
 
-- **Clear space:** the height of the gold cursor on every side.
-- **Minimum size:** mark 20 px; wordmark 120 px wide.
-- **Don't:** stretch it, recolour the cursor, add shadows or gradients, or set it on a busy photo.
+- **Clear space:** the height of the red square on every side.
+- **Minimum size:** wordmark 96 px wide; mark 20 px.
+- **Don't:** stretch it, recolour the full stop, round its corners, add shadows, or set it on a photo.
 
 ---
 
 ## 3. Colour
 
-The base is quiet: ivory paper and ink. Colour arrives in blocks (cards, bands, charts) so it reads like a well-built dashboard: each colour means something.
+Swiss precision: black and white do the work, one red does the pointing.
 
-### Core
 | Name | Hex | RGB | Role |
 |---|---|---|---|
-| Ivory | `#FAF8F4` | 250, 248, 244 | Page background |
-| Ink | `#14182B` | 20, 24, 43 | Text, buttons, rules |
-| Ledger Navy | `#1F2B5C` | 31, 43, 92 | Primary brand colour, the mark, dark cards |
-| Growth Green | `#18493C` | 24, 73, 60 | Positive variance, dark cards |
-| Signal Gold | `#E3A62B` | 227, 166, 43 | Accent: the cursor, highlights, one per view |
+| Ink | `#0A0A0A` | 10, 10, 10 | Text, rules, dark bands, footer |
+| Paper | `#FFFFFF` | 255, 255, 255 | Page background |
+| Stone | `#F2F0EB` | 242, 240, 235 | Quiet panels and alternate bands |
+| Signal Red | `#D42E12` | 212, 46, 18 | The one accent: buttons, full stops, numbers, the final call-to-action band |
+| Graphite | `#5C5C5C` | 92, 92, 92 | Secondary text on white |
+| Ash | `#A3A3A3` | 163, 163, 163 | Secondary text on ink |
 
-### Supporting
-| Name | Hex | RGB | Role |
-|---|---|---|---|
-| Variance Coral | `#B23A26` | 178, 58, 38 | Negative variance, warm dark cards |
-| Peach | `#FFD8C4` | 255, 216, 196 | Testimonial band |
-| Blush | `#F8CED4` | 248, 206, 212 | Light cards |
-| Sky | `#D2E2F3` | 210, 226, 243 | Light cards, chart fills |
-| Mint | `#8FD1AE` | 143, 209, 174 | Shapes on dark green |
-| Cream | `#F7EFE2` | 247, 239, 226 | Light cards, quiet panels |
-| Mist | `#6B6F80` | 107, 111, 128 | Secondary text |
+**In charts:** ink for actuals, graphite for budget or prior period, Signal Red only for the one number the chart is about.
 
-**In charts:** navy for actuals, gold for budget, green for favourable, coral for adverse. Keep that meaning everywhere, including slides.
-
-**Accessibility (measured, WCAG 2.1):** Ink on Ivory 16.6:1, Ink on Peach 13.3:1, Ivory on Ledger Navy 12.7:1, Ivory on Growth Green 9.6:1, Ivory on Variance Coral 5.6:1, Mist on Ivory 4.7:1, Ink on Signal Gold 8.2:1. Signal Gold on Ivory is only 2.0:1. Use Signal Gold for shapes and fills only, never for text on ivory; ink text on a gold fill is fine.
+**Accessibility (measured, WCAG 2.1):** Ink on Paper 19.8:1 · Ink on Stone 17.4:1 · Graphite on Paper 6.7:1 · Ash on Ink 7.9:1 · White on Signal Red 5.0:1 · Signal Red on Paper 5.0:1. All pass AA for normal text.
 
 ---
 
@@ -92,54 +92,53 @@ The base is quiet: ivory paper and ink. Colour arrives in blocks (cards, bands, 
 
 | Role | Font | Source |
 |---|---|---|
-| Display and quotes | **Newsreader** (400, 500) | Google Fonts, OFL |
-| Body and UI | **Inter** (400, 500, 600) | Google Fonts, OFL |
-| Labels and numbers | **JetBrains Mono** (400, 500) | Google Fonts, OFL |
+| Display, headlines, numbers | **Archivo** (800, 900) | Google Fonts, OFL |
+| Body and UI | **Inter** (400, 500, 600, 700) | Google Fonts, OFL |
 
-The serif carries the voice; it's what a well-edited annual report feels like. Inter keeps everything else plain. The mono face is the engineer's signature: eyebrows, captions, figures and formulas, set in capitals with wide tracking.
+| Element | Desktop | Mobile | Line height | Tracking |
+|---|---|---|---|---|
+| Hero headline (Archivo 900) | 104 px | 44 px | 0.92 | −0.045em |
+| Section title (Archivo 800) | 60 px | 32 px | 1.02 | −0.035em |
+| Big number (Archivo 900) | 76 px | 48 px | 1.0 | −0.045em |
+| H3 (Archivo 800) | 26–30 px | 24 px | 1.1 | −0.02em |
+| Body (Inter 400) | 17 px | 16 px | 1.6 | 0 |
+| Label (Inter 600, caps) | 14 px | 13 px | 1.4 | +0.08em |
 
-| Element | Desktop | Mobile | Line height |
-|---|---|---|---|
-| Hero headline (Newsreader 400) | 132 px | 52 px | 1.0 |
-| Statement (Newsreader 400) | 64 px | 34 px | 1.12 |
-| H2 (Newsreader 500) | 44 px | 30 px | 1.15 |
-| H3 (Inter 600) | 20 px | 18 px | 1.3 |
-| Body (Inter 400) | 17 px | 16 px | 1.6 |
-| Eyebrow (JetBrains Mono 500, caps, +0.18em) | 13 px | 12 px | 1.4 |
-
-Use tabular figures for any column of numbers.
+Headlines end with a red full stop when they are a statement. Use it once or twice per page, not on every heading.
 
 ---
 
-## 5. Imagery and illustration
+## 5. Layout and imagery
 
-- **Card wall.** Flat colour cards with one simple geometric shape (triangle, pentagon, diamond, half-circle). It's the brand's signature pattern: use it for LinkedIn banners, carousel covers and slide dividers.
-- **Charts as illustration.** Bars, waterfalls and trend lines drawn flat in brand colours, with ink outlines. No 3D, no gradients.
-- **The painted hero.** A hand-painted animation (bar-chart seedlings growing) for the website. It's the one playful piece; keep it to the website.
-- **Photography.** A real headshot in natural light, plain warm background, shoulders up. Desk shots should show real work (printouts, a laptop with a model open), not staged handshakes.
-- **Icons.** Outline, 2 px stroke, round caps, 24 px grid.
+- **Grid.** 12 columns, 56 px outer margin on desktop, 16 px on phones. Content aligns hard left.
+- **Rules.** A 2 px ink rule opens every section; 1 px rules separate items inside it. Rules replace boxes and cards.
+- **Numbers as images.** A result in giant Archivo is the main illustration. No stock photos of graphs or handshakes.
+- **Photography.** One real portrait: natural light, plain background, shoulders up, looking at the camera. Black-and-white or colour, never filtered.
+- **Charts.** Flat, ink and graphite with one red highlight. No 3D, gradients or pie charts.
+- **Icons.** Avoid them. Numbered labels (01, 02, 03) do the same job and fit the grid.
+- **Motion.** Sections fade up 18 px on scroll. Nothing loops or bounces. Respect "reduce motion".
 
 ---
 
 ## 6. Voice and tone
 
-Our voice is **plain, exact and kind**.
+Our voice is **direct, exact and calm**.
 
 | We are | We are not |
 |---|---|
-| Specific ("cut close time from 9 days to 6") | Vague ("drove efficiencies") |
-| Confident | Boastful |
-| Plain English | Jargon for its own sake |
-| Generous with method | Gatekeeping |
+| Specific ("close the month in 3 days") | Vague ("optimise your finance") |
+| Confident | Salesy |
+| Plain English | Finance jargon |
+| Honest about fit | Yes to everything |
 
 | Context | Tone | Example |
 |---|---|---|
-| Website | Calm, direct | "Budgets that hold up when the year doesn't." |
-| LinkedIn cheat-code | Teacherly, quick | "Colour your inputs blue. Hardcodes hide in plain sight." |
-| Board slide | Headline first | "Revenue is 4% ahead of budget; marketing spend explains half." |
-| Email | Warm, short | "Happy to walk you through the model on Thursday." |
+| Website | Direct, founder-first | "Finance that runs. So you can build." |
+| LinkedIn | Teacherly, quick | "Your runway number is only as good as your hiring plan. Model the hires first." |
+| Proposal | Clear, scoped | "Fixed fee: [amount]. Delivered in four weeks. Two revision rounds." |
+| Email | Warm, short | "Here's the model. The three numbers to watch are on the first tab." |
 
-**Rules:** active voice; sentences under 20 words; numbers over adjectives; no em-dash chains; no "leverage, seamless, unlock, elevate". Run `npm run slop` on website copy before publishing.
+**Rules:** active voice; sentences under 20 words; numbers over adjectives; only publish numbers you can back up. Run `npm run slop` on website copy before publishing.
 
 ---
 
@@ -147,45 +146,43 @@ Our voice is **plain, exact and kind**.
 
 **Email signature**
 ```
-Raghda Medhat Ali
-The FP&A Engineer · [Title], [Company]
-[email] · linkedin.com/in/[handle]
+Raghda Ali
+Finance systems for startups
+[email] · linkedin.com/in/[handle] · [website]
+Book a call: [Calendly link]
 ```
 
 **LinkedIn**
-- Profile photo: the headshot, or the mark on Ivory (400 × 400).
-- Banner (1128 × 191): Ivory with a strip of the card wall on the right, "The FP&A Engineer" in Newsreader on the left.
-- Headline: `FP&A · The FP&A Engineer · Budgets, forecasts and performance reviews that leaders act on`
-- Carousels: Ivory pages, one card-wall cover, Newsreader headline, mono page numbers.
+- Profile photo: the portrait (400 × 400), or `mark.svg` exported as PNG.
+- Banner (1128 × 191): white, "Finance that runs. So you can build." in Archivo 900 on the left, a thin ink rule and the red square on the right.
+- Headline: `Finance systems for startups · FP&A, investor models & finance automation for Gulf founders`
+- Posts and carousels: white pages, Archivo headline, one big number per slide, red only for the key figure.
 
-**Slides:** Ivory background, Newsreader action titles, Inter body, chart colours as in section 3, the mark bottom-right at 20 px.
-
-**CV:** one page, wordmark top-left, mono eyebrows for section names, navy rules.
+**Proposals and slides:** white background, 2 px ink rule under the title, Archivo action titles, Inter body, numbered sections, the mark bottom-right at 20 px.
 
 ---
 
 ## 8. Do's and don'ts
 
 **Do**
-- Keep pages mostly ivory and ink; let colour come in blocks.
-- Give each chart colour one meaning and keep it.
-- Use one gold accent per view.
-- Put a number in every claim you can back up.
+- Keep pages mostly black and white; let red point at one thing per view.
+- Lead with a number wherever you can back it up.
+- Use rules and whitespace instead of boxes, shadows and cards.
 
 **Don't**
-- Use more than one card-wall moment per page or slide.
-- Set text in gold on a light background, or put text on the mint or sky shapes.
-- Mix in other fonts, gradients or drop shadows (the hard ink shadow on cards and buttons is the one exception).
-- Publish an unverified number. If you can't evidence it, cut it.
+- Use red for body text or long passages.
+- Add a second accent colour, gradients, drop shadows or rounded corners.
+- Mix in other fonts.
+- Publish an example or unverified number.
 
 ---
 
 ### Quick reference
 
 ```
-Colours  Ivory #FAF8F4 · Ink #14182B · Ledger Navy #1F2B5C · Growth Green #18493C · Signal Gold #E3A62B
-         Coral #B23A26 · Peach #FFD8C4 · Blush #F8CED4 · Sky #D2E2F3 · Cream #F7EFE2
-Fonts    Newsreader (display) · Inter (body) · JetBrains Mono (labels, numbers)
-Mark     navy cell, serif R, gold cursor · min 20 px
-Voice    plain, exact, kind
+Colours  Ink #0A0A0A · Paper #FFFFFF · Stone #F2F0EB · Signal Red #D42E12 · Graphite #5C5C5C
+Fonts    Archivo 800/900 (display) · Inter 400–700 (body)
+Logo     "Raghda Ali" + red square full stop · min 96 px
+Tagline  Finance that runs. So you can build.
+Voice    direct, exact, calm
 ```
