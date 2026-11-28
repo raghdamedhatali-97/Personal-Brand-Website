@@ -146,3 +146,31 @@ Content filter from this promise: every video and post must answer one of three 
 1. Does this make the viewer more money?
 2. Does this save them real time this week?
 3. Does this make their life better away from the screen?
+
+---
+
+## 8. Reference: Candy Mellania (@candymellania, 16.8K)
+
+What to copy (the structure, not the words):
+- Name field: `Name | 3 topics` → `Raghda Medhat | Money, AI & Life`
+- Category shown under the name (Science & Tech) → **Education**
+- Line 1 = role + emoji, then one line per pillar, each with its own emoji
+- Lifestyle is part of the brand (travel highlights, nature reels) → our 20% hobbies pillar
+- 3 pinned reels: "Allow me to reintroduce myself" (her top at 23.8K), lifestyle, adventure
+- Covers: face + big title in one consistent style ("6 Platforms to Build Your Data Skills")
+
+Bio in this structure:
+```
+Finance Systems Builder 👩🏻‍💻
+Making money & AI make sense 💡
+AI explained for everyday life ⏱️
+Hobbies that keep your brain yours 🎨
+```
+Alternative line 1: `Finance pro 📊 No job applications since 2022`
+
+Pinned reels for launch:
+1. "Allow me to introduce myself": who I am, the no-applications story, what this page gives you
+2. The best money + AI reel from the first 2 weeks
+3. A hobby reel (you away from screens)
+
+Highlights: Start here · AI tools · Money · Hobbies · Work with me
