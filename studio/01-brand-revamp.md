@@ -126,19 +126,19 @@ All options fit 150 characters with a 25-character email.
 
 ## 7. The core promise (Raghda's own words, 28 Nov)
 
-> How to really use AI in your life to make more money, save time and be happier, without any bullshit.
+> How to really use AI in your life to make more money, save time and be happier.
 
-Short form for every profile: **No-BS AI for your money, time and happiness.**
-Show name candidate: **AI Without the BS** (use "No Hype" instead of "No BS" where a bank or brand partner might mind).
+Short form for every profile: **Real AI for your money, time and happiness.** (No "BS" or "bullshit" anywhere in the profile.)
+Show name candidate: **Real AI, Real Life**.
 
-Name field: `Raghda Medhat | No-BS AI · Money · Time`
+Name field: `Raghda Medhat | AI · Money · Time`
 
 | # | Bio (fits 150 characters with a 25-character email) |
 |---|---|
-| A | AI for real life. No BS. / More money · More time · Happier you / No job applications since 2022. 5–6 offers a year / 📩 [email] |
-| B | How to actually use AI, without the BS / Make more money. Save hours. Be happier. / 📍[city] \| 📩 [email] / ⬇️ Free guide |
+| A | AI for real life. No hype. / More money · More time · Happier you / No job applications since 2022. 5–6 offers a year / 📩 [email] |
+| B | How to actually use AI in your life / Make more money. Save hours. Be happier. / 📍[city] \| 📩 [email] / ⬇️ Free guide |
 | C | Real AI. Real life. Zero hype. / 💰 More money  ⏱️ More time  🙂 More joy / 📩 [email] |
-| D | No-BS AI for your money, time and happiness / Finance pro. Tested on my own life first. / 📍[city] \| 📩 [email] |
+| D | Practical AI for your money, time and happiness / Finance pro. Tested on my own life first. / 📍[city] \| 📩 [email] |
 
 Recommended: **A**.
 
