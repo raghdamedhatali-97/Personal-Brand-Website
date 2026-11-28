@@ -121,3 +121,28 @@ All options fit 150 characters with a 25-character email.
 | 5 | Elevating your 30s | Simple systems for your money, time and mind / AI saves your time. Hobbies give your brain back. / 🎁 Free guide ⬇️ |
 
 **Recommended:** Let AI work for you, not instead of you / No job applications since 2022. Still 5–6 offers a year / 📍[city] \| 📩 [email]
+
+---
+
+## 7. The core promise (Raghda's own words, 28 Nov)
+
+> How to really use AI in your life to make more money, save time and be happier, without any bullshit.
+
+Short form for every profile: **No-BS AI for your money, time and happiness.**
+Show name candidate: **AI Without the BS** (use "No Hype" instead of "No BS" where a bank or brand partner might mind).
+
+Name field: `Raghda Medhat | No-BS AI · Money · Time`
+
+| # | Bio (fits 150 characters with a 25-character email) |
+|---|---|
+| A | AI for real life. No BS. / More money · More time · Happier you / No job applications since 2022. 5–6 offers a year / 📩 [email] |
+| B | How to actually use AI, without the BS / Make more money. Save hours. Be happier. / 📍[city] \| 📩 [email] / ⬇️ Free guide |
+| C | Real AI. Real life. Zero hype. / 💰 More money  ⏱️ More time  🙂 More joy / 📩 [email] |
+| D | No-BS AI for your money, time and happiness / Finance pro. Tested on my own life first. / 📍[city] \| 📩 [email] |
+
+Recommended: **A**.
+
+Content filter from this promise: every video and post must answer one of three questions, or it doesn't get made.
+1. Does this make the viewer more money?
+2. Does this save them real time this week?
+3. Does this make their life better away from the screen?
