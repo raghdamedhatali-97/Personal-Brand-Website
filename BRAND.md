@@ -40,11 +40,13 @@ Bracketed values are yours to confirm.
 - *Secondary:* investors and operators who refer founders; finance hires who inherit the system.
 
 **Services**
-1. Budgeting & forecasting
-2. Financial models (fundraising, three-statement, unit economics)
-3. Reporting & dashboards
-4. Finance automation (an operating system for the finance function)
-5. Fractional FP&A & training
+1. Planning & forecasting system
+2. Investor & fundraising models
+3. Live dashboards (Power BI, Omni)
+4. Automation & AI agents (built with Claude Code)
+5. Fractional finance systems lead
+
+**Positioning rule: systems, not spreadsheets.** Excel and Google Sheets appear only as the problem being replaced (or as an export option), never as a tool the brand sells.
 
 ---
 
