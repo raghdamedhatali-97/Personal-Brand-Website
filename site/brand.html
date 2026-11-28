@@ -8,49 +8,61 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 <style>
-  .board { padding-top: 48px; padding-bottom: 96px; }
-  .board h1 { font-size: clamp(44px, 7vw, 88px); margin-bottom: 12px; }
-  .board .lede { color: var(--grey); margin-bottom: 56px; }
-  .block { border-top: var(--rule); padding-top: 20px; margin-bottom: 64px; display: grid; grid-template-columns: 3fr 9fr; gap: 32px; }
-  .logos { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 16px; }
-  .logos div { display: grid; place-items: center; min-height: 180px; padding: 32px; border: 1px solid var(--ink); }
-  .logos .dark { background: var(--ink); border-color: var(--ink); }
-  .logos img { max-height: 48px; width: auto; }
-  .logos .sq img { max-height: 96px; }
-  .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-  .sw { border: 1px solid var(--ink); }
-  .sw i { display: block; height: 120px; }
-  .sw p { padding: 12px 14px; font-size: 14px; line-height: 1.5; }
-  .sw b { font: 800 18px var(--display); display: block; }
-  .type p { margin-bottom: 18px; }
-  .t1 { font: 900 72px/.95 var(--display); letter-spacing: -.045em; }
-  .t2 { font: 800 40px/1.05 var(--display); letter-spacing: -.035em; }
-  .t3 { font: 400 17px/1.6 var(--body); max-width: 60ch; }
-  .t4 { font: 600 14px var(--body); letter-spacing: .08em; text-transform: uppercase; }
-  .voice { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; }
-  .voice li { border-top: 1px solid var(--ink); padding: 14px 0; }
-  .voice li span { color: var(--grey); }
+  .board { max-width: var(--max); margin: 0 auto; padding: 56px var(--gutter) 96px; }
+  .board h1 { font-size: clamp(40px, 6vw, 72px); margin: 0 0 10px; text-align: left; }
+  .board .lede { color: var(--muted); margin-bottom: 40px; }
+  .block { margin-bottom: 20px; padding: 28px; }
+  .block > .eyebrow { margin-bottom: 18px; }
+  .logos { display: grid; grid-template-columns: 2fr 1fr 2fr; gap: 14px; }
+  .logos div { display: grid; place-items: center; min-height: 170px; padding: 28px; border-radius: var(--r-sm); background: var(--bg); }
+  .logos .dark { background: var(--ink); }
+  .logos img { max-height: 44px; width: auto; }
+  .logos .sq img { max-height: 104px; }
+  .swatches { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .sw i { display: block; height: 96px; border-radius: var(--r-sm); border: 1px solid var(--line); }
+  .sw p { padding: 10px 2px 0; font-size: 13px; line-height: 1.45; color: var(--muted); }
+  .sw b { display: block; color: var(--ink); font: 600 15px var(--display); }
+  .type p { margin-bottom: 14px; }
+  .t1 { font: 600 64px/1 var(--display); letter-spacing: -.05em; }
+  .t2 { font: 600 34px/1.1 var(--display); letter-spacing: -.04em; }
+  .t3 { color: var(--muted); max-width: 60ch; }
+  .tiles { display: flex; gap: 14px; flex-wrap: wrap; }
+  .tiles .tile { position: static; }
+  .voice { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .voice li { background: var(--bg); border-radius: 12px; padding: 12px 16px; font-weight: 500; }
+  .voice span { color: var(--muted); font-weight: 400; }
   @media (max-width: 760px) {
-    .block { grid-template-columns: 1fr; }
-    .logos, .swatches, .voice { grid-template-columns: 1fr; }
-    .t1 { font-size: 48px; }
+    .logos, .voice { grid-template-columns: 1fr; }
+    .swatches { grid-template-columns: repeat(2, 1fr); }
+    .t1 { font-size: 44px; }
   }
 </style>
 </head>
 <body>
-<header class="nav"><div class="wrap nav-inner">
-  <a class="logo" href="./"><img src="assets/brand/wordmark.svg" alt="Raghda Ali" width="132" height="24"></a>
-  <span class="section-label">Brand board</span>
-</div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></symbol>
+  <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+</defs></svg>
 
-<main class="wrap board">
-  <h1>Finance that runs<span class="dot">.</span></h1>
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="./"><img src="assets/brand/wordmark.svg" alt="Raghda Ali" width="104" height="19"></a>
+    <div class="nav-links"><span>Brand board</span></div>
+    <div class="nav-actions"><a class="pill pill-dark" href="./">Back to site</a></div>
+  </nav>
+</header>
+
+<main class="board">
+  <h1>Finance that runs.</h1>
   <p class="lede">The Raghda Ali identity on one page. Full rules in BRAND.md.</p>
 
-  <section class="block"><h2 class="section-label">Logo</h2>
+  <section class="card block"><p class="eyebrow">Logo</p>
     <div class="logos">
       <div><img src="assets/brand/wordmark.svg" alt="Wordmark"></div>
       <div class="sq"><img src="assets/brand/mark.svg" alt="Mark"></div>
@@ -58,27 +70,38 @@
     </div>
   </section>
 
-  <section class="block"><h2 class="section-label">Colour</h2>
+  <section class="card block"><p class="eyebrow">Colour</p>
     <div class="swatches">
-      <div class="sw"><i style="background:#0A0A0A"></i><p><b>Ink</b>#0A0A0A · text, rules, dark bands</p></div>
-      <div class="sw"><i style="background:#FFFFFF;border-bottom:1px solid #0A0A0A"></i><p><b>Paper</b>#FFFFFF · background</p></div>
-      <div class="sw"><i style="background:#D42E12"></i><p><b>Signal Red</b>#D42E12 · the one accent</p></div>
-      <div class="sw"><i style="background:#F2F0EB"></i><p><b>Stone</b>#F2F0EB · quiet bands</p></div>
-      <div class="sw"><i style="background:#5C5C5C"></i><p><b>Graphite</b>#5C5C5C · secondary text</p></div>
-      <div class="sw"><i style="background:#A3A3A3"></i><p><b>Ash</b>#A3A3A3 · secondary text on ink</p></div>
+      <div class="sw"><i style="background:#6A4AF0"></i><p><b>Violet</b>#6A4AF0 · brand</p></div>
+      <div class="sw"><i style="background:#D2401A"></i><p><b>Signal Orange</b>#D2401A · main button</p></div>
+      <div class="sw"><i style="background:#0B0B0F"></i><p><b>Ink</b>#0B0B0F · type</p></div>
+      <div class="sw"><i style="background:#F4F4F6"></i><p><b>Canvas</b>#F4F4F6 · page</p></div>
+      <div class="sw"><i style="background:#FFFFFF"></i><p><b>Card</b>#FFFFFF · cards</p></div>
+      <div class="sw"><i style="background:#8B70FF"></i><p><b>Violet Soft</b>#8B70FF · fills</p></div>
+      <div class="sw"><i style="background:#FF6A3D"></i><p><b>Orange Soft</b>#FF6A3D · fills</p></div>
+      <div class="sw"><i style="background:#FFD43B"></i><p><b>Sun</b>#FFD43B · tiles</p></div>
+      <div class="sw"><i style="background:#29C1EE"></i><p><b>Sky</b>#29C1EE · tiles</p></div>
+      <div class="sw"><i style="background:#5E5E69"></i><p><b>Slate</b>#5E5E69 · secondary</p></div>
     </div>
   </section>
 
-  <section class="block type"><h2 class="section-label">Type</h2>
-    <div>
-      <p class="t1">Archivo 900<span class="dot">.</span></p>
-      <p class="t2">Archivo 800 for section titles</p>
-      <p class="t3">Inter 400 for body copy. Short sentences, active voice, numbers over adjectives. A founder should understand every line on the first read.</p>
-      <p class="t4">Inter 600 · labels in capitals</p>
+  <section class="card block"><p class="eyebrow">Icon tiles</p>
+    <div class="tiles">
+      <span class="tile t-main"><svg><use href="#i-check"/></svg></span>
+      <span class="tile t-yellow"><svg><use href="#i-bulb"/></svg></span>
+      <span class="tile t-cyan"><svg><use href="#i-bank"/></svg></span>
+      <span class="tile t-orange"><svg><use href="#i-shield"/></svg></span>
+      <span class="tile t-white"><svg><use href="#i-trend"/></svg></span>
     </div>
   </section>
 
-  <section class="block"><h2 class="section-label">Voice</h2>
+  <section class="card block type"><p class="eyebrow">Type</p>
+    <p class="t1">Inter Tight 600</p>
+    <p class="t2">Section titles, tight and centred</p>
+    <p class="t3">Inter 400 for body copy. Short sentences, active voice, numbers over adjectives. A founder should understand every line on the first read.</p>
+  </section>
+
+  <section class="card block"><p class="eyebrow">Voice</p>
     <ul class="voice">
       <li>Specific <span>· not vague</span></li>
       <li>Confident <span>· not salesy</span></li>
@@ -86,8 +109,6 @@
       <li>Honest about fit <span>· not yes to everything</span></li>
     </ul>
   </section>
-
-  <a class="btn" href="./">Back to the site</a>
 </main>
 </body>
 </html>

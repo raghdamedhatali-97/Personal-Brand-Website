@@ -5,7 +5,7 @@ const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 if (!calm && 'IntersectionObserver' in window) {
   document.documentElement.classList.add('js');
   const items = document.querySelectorAll(
-    '.section-head, .pains li, .services li, .results li, .steps li, .about > *, .faq, .cta-inner > *'
+    '.head, .hero-stats, .bento .card, .fcard, .float-center, .tools-card, .steps li, .qcard, .about, .faq, .cta'
   );
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {

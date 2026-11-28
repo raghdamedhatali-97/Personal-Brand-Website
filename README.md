@@ -2,7 +2,7 @@
 
 The landing page for **Raghda Ali · Finance systems for startups**: FP&A and finance automation for startup founders in the Gulf. One page that sells five services and ends in a "Book a call" button (Calendly).
 
-Tagline: *Finance that runs. So you can build.* Style: Swiss precision (black, white, one Signal Red, Archivo + Inter).
+Tagline: *Finance that runs. So you can build.* Style: soft product look (pale grey canvas, white cards, violet and orange accents, Inter Tight + Inter), inspired by the layout of a SaaS landing page on Dribbble.
 
 The repo also keeps the animation kit from [ClaudeAnimationBase](https://github.com/JohnHeibel/ClaudeAnimationBase) by John Heibel (MIT). The new landing page doesn't use it.
 

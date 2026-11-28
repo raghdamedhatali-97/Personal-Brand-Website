@@ -8,165 +8,268 @@
 <meta property="og:title" content="Raghda Ali · Finance systems for startups">
 <meta property="og:description" content="Finance that runs. So you can build. Budgets, models, reporting and automation for Gulf founders.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0A0A0A">
+<meta name="theme-color" content="#F4F4F6">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="has-examples">
 
-<!-- EDIT: the figures marked data-example are made up. Replace each one with a real result,
-     then delete class="has-examples" from <body> above to remove the red draft banner. -->
-<div class="draft-note" role="note">Draft: the result figures on this page are examples. Replace them before publishing.</div>
+<!-- EDIT: every element marked data-example (result figures and quotes) is made up.
+     Replace them with real ones, then delete class="has-examples" from <body> to remove the draft banner. -->
+<div class="draft-note" role="note">Draft: figures and quotes marked with a wavy line are examples. Replace them before publishing.</div>
 
-<!-- EDIT: put your Calendly link in every href="https://calendly.com/YOUR-LINK" (5 places) -->
+<!-- EDIT: put your Calendly link in every href="https://calendly.com/YOUR-LINK" -->
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="logo" href="#top" aria-label="Raghda Ali, home"><img src="assets/brand/wordmark.svg" alt="Raghda Ali" width="132" height="24"></a>
-    <nav aria-label="Main">
+<!-- Shared icon set (simple 24px line icons) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12.5 2.8 2.8L16.5 9.5"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.8.6 1.1 1.4 1.1 2.2h5c0-.8.3-1.6 1.1-2.2A6 6 0 0 0 12 3Z"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10 12 4l9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 20h18"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 5 6v5c0 4.5 3 8.3 7 10 4-1.7 7-5.5 7-10V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6"/></symbol>
+    <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8M15 7h6v6"/></symbol>
+    <symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M9 4v16M15 4v16"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.3-5.5 6.5-5.5s5.7 2 6.5 5.5M16 4.8a3.5 3.5 0 0 1 0 6.4M18.5 14.8c1.6.8 2.6 2.6 3 5.2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 3H6v18h12V7l-4-4Z"/><path d="M14 3v4h4M9 13h6M9 17h6"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-coin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-in" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav-wrap">
+  <nav class="nav" aria-label="Main">
+    <a class="logo" href="#top" aria-label="Raghda Ali, home"><img src="assets/brand/wordmark.svg" alt="Raghda Ali" width="104" height="19"></a>
+    <div class="nav-links">
       <a href="#services">Services</a>
-      <a href="#results">Results</a>
+      <a href="#stages">Who it's for</a>
       <a href="#process">Process</a>
-      <a href="#about">About</a>
-    </nav>
-    <a class="btn btn-sm" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a call</a>
-  </div>
+      <a href="#faq">FAQ</a>
+    </div>
+    <div class="nav-actions">
+      <!-- EDIT: your LinkedIn URL -->
+      <a class="pill pill-ghost" href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">LinkedIn</a>
+      <a class="pill pill-dark" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a call</a>
+    </div>
+  </nav>
 </header>
 
 <main id="top">
 
-  <!-- HERO -->
-  <section class="hero wrap">
-    <p class="kicker">Finance systems for startups · Gulf &amp; MENA</p>
-    <div class="hero-grid">
-      <h1>Finance that runs<span class="dot">.</span><br>So you can build<span class="dot">.</span></h1>
-      <figure class="photo hero-photo">
-        <!-- EDIT: save your photo as site/assets/photo.jpg (portrait, at least 800 × 1000 px) -->
-        <img src="assets/photo.jpg" alt="Raghda Ali" width="800" height="1000" onerror="this.remove()">
-        <figcaption>Your photo</figcaption>
-      </figure>
+  <!-- HERO: a small finance system drawn as connected tiles -->
+  <section class="hero">
+    <div class="graph" aria-hidden="true">
+      <svg class="graph-lines" viewBox="0 0 1000 300" preserveAspectRatio="none">
+        <path d="M150 105 H260 L330 150 H440"/><path d="M285 75 H340 L390 150"/><path d="M265 200 H330 L390 150"/>
+        <path d="M560 150 H660 L720 75 H800"/><path d="M610 150 L680 220 H760"/><path d="M660 150 H820"/>
+        <circle cx="340" cy="75" r="3"/><circle cx="330" cy="200" r="3"/><circle cx="720" cy="75" r="3"/><circle cx="680" cy="220" r="3"/>
+      </svg>
+      <div class="tile t-photo">
+        <!-- shows site/assets/photo.jpg when you add it -->
+        <img src="assets/photo.jpg" alt="" onerror="this.remove()"><span>RA</span>
+      </div>
+      <div class="tile t-yellow"><svg><use href="#i-bulb"/></svg></div>
+      <div class="tile t-cyan"><svg><use href="#i-bank"/></svg></div>
+      <div class="tile t-main"><svg><use href="#i-check"/></svg></div>
+      <div class="tile t-orange"><svg><use href="#i-shield"/></svg></div>
+      <div class="tile t-white t-chart"><svg><use href="#i-trend"/></svg></div>
+      <div class="tile t-small"><svg><use href="#i-coin"/></svg></div>
     </div>
-    <div class="hero-foot">
-      <p class="lede">I build the budgets, investor models, reporting and finance automation that let founders know their numbers every week. You get answers on Monday, not at the end of the quarter.</p>
-      <div class="stat" data-example><b>$3M</b><span>seed round raised on a model I built</span></div>
-      <div class="stat" data-example><b>10→3</b><span>days to close the month after automation</span></div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">Finance systems for startups · Gulf &amp; MENA</p>
+      <h1>Finance that runs.<br>So you can build.</h1>
+      <p class="sub">Budgets, investor models, reporting and finance automation for founders who want to know their numbers every week.</p>
       <div class="hero-cta">
-        <a class="btn" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a 30-min call</a>
-        <span class="note">Free. No slides, no sales pitch.</span>
+        <a class="pill pill-accent pill-lg" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a free 30-min call</a>
+        <a class="pill pill-ghost pill-lg" href="#services">See services</a>
+      </div>
+    </div>
+
+    <ul class="hero-stats">
+      <li data-example><b>$3M</b><span>seed round raised on a model I built</span></li>
+      <li data-example><b>10 → 3</b><span>days to close the month</span></li>
+      <li data-example><b>40 h</b><span>of manual reporting removed monthly</span></li>
+    </ul>
+  </section>
+
+  <!-- STAGES: bento cards with small product mockups -->
+  <section id="stages" class="section">
+    <div class="head">
+      <h2>Built for every stage</h2>
+      <p>From the first investor model to a finance team that closes the month in days.</p>
+    </div>
+
+    <div class="bento">
+      <article class="card">
+        <div class="mock mock-bars" aria-hidden="true">
+          <div class="mock-top"><span>Burn vs budget</span><em>Monthly</em></div>
+          <div class="bars">
+            <i style="--h:48%"></i><i class="o" style="--h:40%"></i>
+            <i style="--h:62%"></i><i class="o" style="--h:55%"></i>
+            <i style="--h:78%"></i><i class="o" style="--h:70%"></i>
+            <i style="--h:56%"></i><i class="o" style="--h:60%"></i>
+          </div>
+        </div>
+        <h3>For founders</h3>
+        <p>See burn, runway and hiring headroom in one view, refreshed every week.</p>
+      </article>
+
+      <article class="card">
+        <div class="mock mock-chip" aria-hidden="true">
+          <div class="ring"></div>
+          <div class="chip"><span class="chip-ic"><svg><use href="#i-file"/></svg></span>Board pack ready · Q3</div>
+          <div class="chip chip-faint">Investor update sent</div>
+        </div>
+        <h3>For investors &amp; boards</h3>
+        <p>A monthly pack with the same numbers every time, so meetings go to decisions, not reconciling.</p>
+      </article>
+
+      <article class="card">
+        <div class="mock mock-docs" aria-hidden="true">
+          <div class="doc"></div><div class="doc doc-b"></div>
+          <span class="badge"><svg><use href="#i-shield"/></svg></span>
+        </div>
+        <h3>For finance teams</h3>
+        <p>Documented models and a close checklist your accountant or first finance hire can run.</p>
+      </article>
+
+      <article class="card card-wide">
+        <div class="mock mock-line" aria-hidden="true">
+          <div class="mock-top"><span>Cash runway forecast</span><em class="seg"><b>Weekly</b> Monthly</em></div>
+          <svg viewBox="0 0 400 120" preserveAspectRatio="none">
+            <path class="area" d="M0 30 L60 34 L120 42 L180 50 L240 64 L300 76 L360 92 L400 98 V120 H0Z"/>
+            <path class="ln" d="M0 30 L60 34 L120 42 L180 50 L240 64 L300 76 L360 92 L400 98"/>
+            <path class="ln ln-b" d="M0 30 L60 32 L120 36 L180 40 L240 46 L300 52 L360 58 L400 62"/>
+          </svg>
+          <div class="legend"><span><i></i>Current plan</span><span><i class="b"></i>After hiring freeze</span><span class="flag">18.5 months</span></div>
+        </div>
+        <div class="wide-copy">
+          <h3>Runway you can trust</h3>
+          <p>Plan scenarios around your next hires or a later fundraise. Change one assumption and see the months move.</p>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="mock mock-orbit" aria-hidden="true">
+          <span class="core"><svg><use href="#i-users"/></svg></span>
+          <span class="o1">CEO</span><span class="o2">CFO</span><span class="o3">Board</span><span class="o4">Ops</span><span class="o5">Sales</span>
+        </div>
+        <h3>One source of truth</h3>
+        <p>Everyone reads the same numbers, from the board deck to the sales targets.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- SERVICES: floating service cards around a centred heading -->
+  <section id="services" class="section services">
+    <div class="float-field">
+      <article class="fcard f1"><span class="ic ic-violet"><svg><use href="#i-cal"/></svg></span><h3>Budgeting &amp; forecasting</h3><p>Annual budget and rolling 18-month forecast on the drivers you control.</p></article>
+      <article class="fcard f2"><span class="ic ic-orange"><svg><use href="#i-grid"/></svg></span><h3>Financial models</h3><p>Three-statement, unit economics and fundraising scenarios that survive due diligence.</p></article>
+      <article class="fcard f3"><span class="ic ic-cyan"><svg><use href="#i-chart"/></svg></span><h3>Reporting &amp; dashboards</h3><p>A monthly pack and live dashboards your board reads in five minutes.</p></article>
+      <article class="fcard f4"><span class="ic ic-yellow"><svg><use href="#i-cog"/></svg></span><h3>Finance automation</h3><p>Bank, accounting and payroll data flowing into one model. The month closes in days.</p></article>
+      <article class="fcard f5"><span class="ic ic-dark"><svg><use href="#i-users"/></svg></span><h3>Fractional FP&amp;A &amp; training</h3><p>A part-time finance lead, plus training so your team runs it after I step back.</p></article>
+
+      <div class="float-center">
+        <span class="tile tile-sm t-main"><svg><use href="#i-check"/></svg></span>
+        <h2>Five services.<br>One finance system.</h2>
+        <p>Start with the piece that hurts most. Each one plugs into the next.</p>
+        <a class="pill pill-violet" href="https://calendly.com/YOUR-LINK" rel="noopener">Find your starting point</a>
       </div>
     </div>
   </section>
 
-  <!-- PROBLEMS -->
-  <section class="band-dark" aria-labelledby="pain-title">
-    <div class="wrap">
-      <h2 id="pain-title" class="section-label">Sound familiar?</h2>
-      <ol class="pains">
-        <li><b>Your investor wants a model by Friday.</b> You have a P&amp;L export and a blank spreadsheet.</li>
-        <li><b>Runway lives in one person's head.</b> Or in a file only they can open without breaking it.</li>
-        <li><b>The month closes three weeks late.</b> So every decision runs on numbers that are already old.</li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- SERVICES -->
-  <section id="services" class="wrap section">
-    <div class="section-head">
-      <h2 class="section-label">Services</h2>
-      <p class="section-title">Five ways I take finance off a founder's plate.</p>
-    </div>
-    <ol class="services">
-      <li>
-        <span class="num">01</span>
-        <h3>Budgeting &amp; forecasting</h3>
-        <p>An annual budget and a rolling 18-month forecast built on the drivers you control: hires, pricing, marketing spend and churn.</p>
-      </li>
-      <li>
-        <span class="num">02</span>
-        <h3>Financial models</h3>
-        <p>Three-statement models, unit economics and fundraising scenarios that hold up when an investor's analyst opens them.</p>
-      </li>
-      <li>
-        <span class="num">03</span>
-        <h3>Reporting &amp; dashboards</h3>
-        <p>A monthly management pack and live dashboards your team and board can read in five minutes, with the same numbers in both.</p>
-      </li>
-      <li>
-        <span class="num">04</span>
-        <h3>Finance automation</h3>
-        <p>An operating system for your finance. Bank, accounting and payroll data flow into one model, so the month closes in days and reports build themselves.</p>
-      </li>
-      <li>
-        <span class="num">05</span>
-        <h3>Fractional FP&amp;A &amp; training</h3>
-        <p>A part-time finance lead for budgets, board meetings and investor updates. I also train your team so they can run it all without me.</p>
-      </li>
-    </ol>
-  </section>
-
-  <!-- RESULTS -->
-  <section id="results" class="band-light">
-    <div class="wrap section">
-      <div class="section-head">
-        <h2 class="section-label">Results</h2>
-        <p class="section-title">Numbers, not adjectives.</p>
-      </div>
-      <!-- EDIT: replace each figure and line with a real result. Keep client names out unless you have permission. -->
-      <ul class="results">
-        <li data-example><b>$3M</b><span>Seed round closed on an investor model and five-year plan I built in two weeks.</span></li>
-        <li data-example><b>10→3</b><span>Days to close the month after connecting bank and accounting data to one model.</span></li>
-        <li data-example><b>40 h</b><span>Of manual reporting removed each month for a 60-person e-commerce team.</span></li>
-        <li data-example><b>18 mo</b><span>Runway forecast, refreshed weekly instead of once a quarter.</span></li>
+  <!-- TOOLS: fanned tiles -->
+  <section class="section">
+    <div class="tools-card">
+      <span class="tile tile-xs t-white"><svg><use href="#i-cog"/></svg></span>
+      <h2>Works with the tools you already use</h2>
+      <!-- EDIT: keep only the tools you actually work with -->
+      <ul class="fan" aria-label="Tools">
+        <li style="--r:-24deg;--y:56px"><span>XL</span><small>Excel</small></li>
+        <li style="--r:-12deg;--y:18px"><span>GS</span><small>Google Sheets</small></li>
+        <li class="is-mid" style="--r:0deg;--y:0px"><span>PBI</span><small>Power BI</small></li>
+        <li style="--r:12deg;--y:18px"><span>ZB</span><small>Zoho Books</small></li>
+        <li style="--r:24deg;--y:56px"><span>XR</span><small>Xero</small></li>
       </ul>
+      <p class="tools-note">Also QuickBooks, Odoo, Looker Studio and your bank's exports.</p>
     </div>
   </section>
 
   <!-- PROCESS -->
-  <section id="process" class="wrap section">
-    <div class="section-head">
-      <h2 class="section-label">Process</h2>
-      <p class="section-title">From first call to a system your team owns.</p>
+  <section id="process" class="section">
+    <div class="head">
+      <h2>From first call to a system you own</h2>
+      <p>Four steps. Fixed fee agreed before any work starts.</p>
     </div>
     <ol class="steps">
-      <li><span class="num">01</span><h3>Call</h3><p>30 minutes. You tell me where finance hurts. I tell you honestly whether I can help.</p></li>
-      <li><span class="num">02</span><h3>Diagnose</h3><p>I review your data, tools and reports, then send a written plan with scope, timeline and a fixed fee within three working days.</p></li>
-      <li><span class="num">03</span><h3>Build</h3><p>Weekly check-ins. You watch the model or system take shape instead of waiting for a big reveal at the end.</p></li>
-      <li><span class="num">04</span><h3>Hand over</h3><p>Documentation, a training session and a month of support, so your team runs it after I step back.</p></li>
+      <li class="card"><span class="step-n">01</span><h3>Call</h3><p>30 minutes. You tell me where finance hurts. I tell you honestly whether I can help.</p></li>
+      <li class="card"><span class="step-n">02</span><h3>Diagnose</h3><p>I review your data, tools and reports, then send a written plan, timeline and fee within three working days.</p></li>
+      <li class="card"><span class="step-n">03</span><h3>Build</h3><p>Weekly check-ins. You watch the model take shape instead of waiting for a big reveal.</p></li>
+      <li class="card"><span class="step-n">04</span><h3>Hand over</h3><p>Documentation, training and a month of support, so your team runs it after I step back.</p></li>
     </ol>
   </section>
 
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="head">
+      <h2>What founders say</h2>
+      <p>Founders and finance leads I've built systems with.</p>
+    </div>
+    <!-- EDIT: real quotes only, with permission. LinkedIn recommendations are a good source. -->
+    <div class="quotes">
+      <figure class="qcard" data-example>
+        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+        <blockquote>"We walked into our seed round with a model the investors' analyst couldn't break. Raghda built it in two weeks."</blockquote>
+        <figcaption><span class="av">AK</span><span><b>[Founder name]</b>[Title, Company]</span></figcaption>
+      </figure>
+      <figure class="qcard qcard-lift" data-example>
+        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+        <blockquote>"Month-end used to take our whole team ten days. Now the reports are ready on day three and nobody stays late."</blockquote>
+        <figcaption><span class="av av-o">SM</span><span><b>[Name]</b>[Head of Finance, Company]</span></figcaption>
+      </figure>
+      <figure class="qcard" data-example>
+        <div class="stars" aria-label="5 out of 5">★★★★★</div>
+        <blockquote>"For the first time I know my runway without asking anyone. The dashboard updates every Monday."</blockquote>
+        <figcaption><span class="av av-c">LH</span><span><b>[Founder name]</b>[CEO, Company]</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
   <!-- ABOUT -->
-  <section id="about" class="band-light">
-    <div class="wrap section about">
-      <figure class="photo about-photo">
-        <img src="assets/photo.jpg" alt="" width="800" height="1000" onerror="this.remove()">
+  <section id="about" class="section">
+    <div class="about card">
+      <figure class="about-photo">
+        <!-- EDIT: save your photo as site/assets/photo.jpg (portrait, at least 800 × 1000 px) -->
+        <img src="assets/photo.jpg" alt="Raghda Ali" width="800" height="1000" onerror="this.remove()">
         <figcaption>Your photo</figcaption>
       </figure>
       <div>
-        <h2 class="section-label">About</h2>
-        <p class="section-title">I build finance the way engineers build software.</p>
-        <!-- EDIT: your story in your own words. Years, industries, one thing you're known for. -->
+        <p class="eyebrow">About</p>
+        <h2>I build finance the way engineers build software.</h2>
+        <!-- EDIT: your story in your own words -->
         <p>I'm Raghda Ali, an FP&amp;A specialist with [X] years in [industries, e.g. e-commerce and SaaS]. I've owned budgets, board packs and investor models from the inside, so I know what breaks when a company grows faster than its spreadsheets.</p>
-        <p>Every model I hand over is tested, documented and traceable: each number ties back to an assumption someone owns. Founders get one place to see their runway, and their team gets a process that runs every month.</p>
-        <dl class="facts">
-          <div><dt>Based in</dt><dd>[City, Country]</dd></div>
-          <div><dt>Works with</dt><dd>Pre-seed to Series B</dd></div>
-          <div><dt>Languages</dt><dd>[English, Arabic]</dd></div>
-        </dl>
-        <!-- EDIT: your LinkedIn URL -->
-        <a class="text-link" href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">See my experience on LinkedIn →</a>
+        <p>Every model I hand over is tested, documented and traceable. Each number ties back to an assumption someone owns.</p>
+        <ul class="facts">
+          <li><small>Based in</small>[City, Country]</li>
+          <li><small>Works with</small>Pre-seed to Series B</li>
+          <li><small>Languages</small>[English, Arabic]</li>
+        </ul>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section id="faq" class="wrap section">
-    <div class="section-head">
-      <h2 class="section-label">Questions</h2>
-      <p class="section-title">What founders ask before the call.</p>
+  <section id="faq" class="section">
+    <div class="head">
+      <h2>Questions founders ask</h2>
     </div>
     <div class="faq">
       <details>
@@ -174,13 +277,8 @@
         <p>Yes. Before revenue, the model is mostly about hiring plans, burn and how much to raise. That is often the most useful time to build it.</p>
       </details>
       <details>
-        <summary>Which tools do you work with?</summary>
-        <!-- EDIT: list the tools you actually use -->
-        <p>Excel and Google Sheets for models, Power BI or Looker Studio for dashboards, and the accounting system you already have, such as Zoho Books, Xero, QuickBooks or Odoo. I fit the system to your stack, not the other way round.</p>
-      </details>
-      <details>
         <summary>How do you price your work?</summary>
-        <p>Projects have a fixed fee, agreed after the diagnosis, so you know the cost before work starts. Fractional FP&amp;A is a monthly retainer.</p>
+        <p>Projects have a fixed fee agreed after the diagnosis, so you know the cost before work starts. Fractional FP&amp;A is a monthly retainer.</p>
       </details>
       <details>
         <summary>Do you work remotely?</summary>
@@ -193,30 +291,36 @@
     </div>
   </section>
 
-  <!-- FINAL CTA -->
-  <section class="cta-band">
-    <div class="wrap cta-inner">
-      <h2>Let's get your numbers running<span class="dot">.</span></h2>
-      <div>
-        <p>Book a 30-minute call. You'll leave with a clear next step, whether or not we work together.</p>
-        <a class="btn btn-invert" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a 30-min call</a>
-      </div>
+  <!-- CTA -->
+  <section class="section">
+    <div class="cta">
+      <h2>Let's get your numbers running.</h2>
+      <p>A free 30-minute call. You'll leave with a clear next step, whether or not we work together.</p>
+      <a class="pill pill-light pill-lg" href="https://calendly.com/YOUR-LINK" rel="noopener">Book a call</a>
     </div>
   </section>
 
 </main>
 
 <footer class="footer">
-  <div class="wrap footer-inner">
-    <img src="assets/brand/wordmark-reversed.svg" alt="Raghda Ali" width="120" height="22">
-    <!-- EDIT: your email and LinkedIn -->
-    <nav aria-label="Contact">
-      <a href="mailto:YOUR-EMAIL">Email</a>
-      <a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener">LinkedIn</a>
-      <a href="https://calendly.com/YOUR-LINK" rel="noopener">Book a call</a>
-    </nav>
-    <p>© <span id="year">2026</span> Raghda Ali</p>
+  <div class="footer-top">
+    <p class="footer-blurb">Raghda Ali builds the finance systems startups run on: budgets, models, reporting and automation.</p>
+    <div class="footer-cols">
+      <div><b>Services</b><a href="#services">Forecasting</a><a href="#services">Models</a><a href="#services">Dashboards</a><a href="#services">Automation</a></div>
+      <div><b>Company</b><a href="#about">About</a><a href="#process">Process</a><a href="#faq">FAQ</a></div>
+    </div>
+    <div class="footer-follow">
+      <b>Get in touch</b>
+      <!-- EDIT: your email and LinkedIn -->
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/YOUR-HANDLE" rel="noopener" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="mailto:YOUR-EMAIL" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+        <a href="https://calendly.com/YOUR-LINK" rel="noopener" aria-label="Book a call"><svg><use href="#i-cal"/></svg></a>
+      </div>
+    </div>
   </div>
+  <p class="giant" aria-hidden="true">Raghda Ali</p>
+  <p class="copy">© <span id="year">2026</span> Raghda Ali</p>
 </footer>
 
 <script src="main.js" defer></script>

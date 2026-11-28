@@ -54,37 +54,42 @@ Files: [`site/assets/brand/`](site/assets/brand/). Letters are converted to outl
 
 | Version | File | Use |
 |---|---|---|
-| Wordmark | `wordmark.svg` | Website header, proposals, CV, email signature |
-| Wordmark on dark | `wordmark-reversed.svg` | Ink or red backgrounds |
+| Wordmark | `wordmark.svg` | Website nav, proposals, CV, email signature |
+| Wordmark on dark | `wordmark-reversed.svg` | Dark or violet backgrounds |
 | Mark | `mark.svg` | Favicon, LinkedIn avatar, slide corner |
-| Mark, light | `mark-light.svg` | Where an ink square is too heavy |
+| Mark, light | `mark-light.svg` | Where the violet tile is too strong |
 
-**The wordmark** is "Raghda Ali" set in Archivo Black (900) with tight tracking, ending in a red square full stop. The full stop is the brand's signature: decisive, finished, nothing left open.
+**The wordmark** is "Raghda Ali" in Inter Tight Bold with tight tracking, ending in a small orange rounded square instead of a full stop.
 
-**The mark** is an ink square with a white R and the same red square.
+**The mark** is a violet rounded tile (like an app icon) with a white R and the same orange square. It matches the tiles used across the website.
 
-- **Clear space:** the height of the red square on every side.
-- **Minimum size:** wordmark 96 px wide; mark 20 px.
-- **Don't:** stretch it, recolour the full stop, round its corners, add shadows, or set it on a photo.
+- **Clear space:** the height of the orange square on every side.
+- **Minimum size:** wordmark 88 px wide; mark 20 px.
+- **Don't:** stretch it, recolour the square, add shadows, or set it on a photo.
 
 ---
 
 ## 3. Colour
 
-Swiss precision: black and white do the work, one red does the pointing.
+Soft, light and product-like: a pale grey canvas, white cards, ink type, and two accents with clear jobs.
 
 | Name | Hex | RGB | Role |
 |---|---|---|---|
-| Ink | `#0A0A0A` | 10, 10, 10 | Text, rules, dark bands, footer |
-| Paper | `#FFFFFF` | 255, 255, 255 | Page background |
-| Stone | `#F2F0EB` | 242, 240, 235 | Quiet panels and alternate bands |
-| Signal Red | `#D42E12` | 212, 46, 18 | The one accent: buttons, full stops, numbers, the final call-to-action band |
-| Graphite | `#5C5C5C` | 92, 92, 92 | Secondary text on white |
-| Ash | `#A3A3A3` | 163, 163, 163 | Secondary text on ink |
+| Canvas | `#F4F4F6` | 244, 244, 246 | Page background |
+| Card | `#FFFFFF` | 255, 255, 255 | Cards, nav, panels |
+| Ink | `#0B0B0F` | 11, 11, 15 | Headlines, body, dark buttons |
+| Slate | `#5E5E69` | 94, 94, 105 | Secondary text |
+| Line | `#E4E4EA` | 228, 228, 234 | Card borders and dividers |
+| Violet | `#6A4AF0` | 106, 74, 240 | Primary brand colour: the mark, main tile, secondary buttons, CTA band |
+| Violet Soft | `#8B70FF` | 139, 112, 255 | Gradients, chart bars, dots |
+| Signal Orange | `#D2401A` | 210, 64, 26 | The main "Book a call" button |
+| Orange Soft | `#FF6A3D` | 255, 106, 61 | Icon tiles, chart bars, the logo square |
+| Sun | `#FFD43B` | 255, 212, 59 | Small icon tiles only |
+| Sky | `#29C1EE` | 41, 193, 238 | Small icon tiles only |
 
-**In charts:** ink for actuals, graphite for budget or prior period, Signal Red only for the one number the chart is about.
+**In charts:** violet for actuals or the current plan, orange for budget or the alternative scenario, ink for labels.
 
-**Accessibility (measured, WCAG 2.1):** Ink on Paper 19.8:1 · Ink on Stone 17.4:1 · Graphite on Paper 6.7:1 · Ash on Ink 7.9:1 · White on Signal Red 5.0:1 · Signal Red on Paper 5.0:1. All pass AA for normal text.
+**Accessibility (measured, WCAG 2.1):** Ink on Canvas 17.9:1 · Slate on Canvas 5.8:1 · Slate on Card 6.4:1 · White on Violet 5.5:1 · White on Signal Orange 4.7:1. The soft orange, sun and sky are for shapes and icon backgrounds; don't put small white text on them.
 
 ---
 
@@ -92,31 +97,30 @@ Swiss precision: black and white do the work, one red does the pointing.
 
 | Role | Font | Source |
 |---|---|---|
-| Display, headlines, numbers | **Archivo** (800, 900) | Google Fonts, OFL |
-| Body and UI | **Inter** (400, 500, 600, 700) | Google Fonts, OFL |
+| Headlines, numbers, card titles | **Inter Tight** (500, 600, 700) | Google Fonts, OFL |
+| Body and UI | **Inter** (400, 500, 600) | Google Fonts, OFL |
 
 | Element | Desktop | Mobile | Line height | Tracking |
 |---|---|---|---|---|
-| Hero headline (Archivo 900) | 104 px | 44 px | 0.92 | −0.045em |
-| Section title (Archivo 800) | 60 px | 32 px | 1.02 | −0.035em |
-| Big number (Archivo 900) | 76 px | 48 px | 1.0 | −0.045em |
-| H3 (Archivo 800) | 26–30 px | 24 px | 1.1 | −0.02em |
-| Body (Inter 400) | 17 px | 16 px | 1.6 | 0 |
-| Label (Inter 600, caps) | 14 px | 13 px | 1.4 | +0.08em |
+| Hero headline (Inter Tight 600) | 88 px | 44 px | 1.0 | −0.05em |
+| Section title (Inter Tight 600) | 54 px | 32 px | 1.04 | −0.04em |
+| Card title (Inter Tight 600) | 19–22 px | 18 px | 1.25 | −0.02em |
+| Body (Inter 400) | 16–18 px | 16 px | 1.6 | 0 |
+| Small / eyebrow (Inter 500) | 13 px | 13 px | 1.4 | +0.02em |
 
-Headlines end with a red full stop when they are a statement. Use it once or twice per page, not on every heading.
+Headlines are centred on the website, in sentence case, set tight.
 
 ---
 
 ## 5. Layout and imagery
 
-- **Grid.** 12 columns, 56 px outer margin on desktop, 16 px on phones. Content aligns hard left.
-- **Rules.** A 2 px ink rule opens every section; 1 px rules separate items inside it. Rules replace boxes and cards.
-- **Numbers as images.** A result in giant Archivo is the main illustration. No stock photos of graphs or handshakes.
-- **Photography.** One real portrait: natural light, plain background, shoulders up, looking at the camera. Black-and-white or colour, never filtered.
-- **Charts.** Flat, ink and graphite with one red highlight. No 3D, gradients or pie charts.
-- **Icons.** Avoid them. Numbered labels (01, 02, 03) do the same job and fit the grid.
-- **Motion.** Sections fade up 18 px on scroll. Nothing loops or bounces. Respect "reduce motion".
+- **Canvas and cards.** Pale grey page, white cards with a 1 px border, 20 px corner radius and a soft shadow.
+- **Floating pill nav.** Centred, rounded, white, with the dark "Book a call" pill on the right.
+- **Icon tiles.** Rounded squares in violet, orange, sun, sky or white, each holding one line icon. Connected by thin grey lines, they show "a system" without stock imagery.
+- **Product-style mockups.** Small charts, chips and documents drawn in brand colours inside cards. Use realistic labels (burn vs budget, runway forecast, board pack).
+- **Photography.** One real portrait: natural light, plain background, shoulders up. No stock photos of people.
+- **Icons.** Line icons, 1.8 px stroke, round caps, 24 px grid.
+- **Motion.** Cards fade up on scroll; hero tiles drift gently. Everything stops for "reduce motion".
 
 ---
 
@@ -154,24 +158,24 @@ Book a call: [Calendly link]
 
 **LinkedIn**
 - Profile photo: the portrait (400 × 400), or `mark.svg` exported as PNG.
-- Banner (1128 × 191): white, "Finance that runs. So you can build." in Archivo 900 on the left, a thin ink rule and the red square on the right.
+- Banner (1128 × 191): pale grey, "Finance that runs. So you can build." in Inter Tight on the left, a few connected icon tiles on the right.
 - Headline: `Finance systems for startups · FP&A, investor models & finance automation for Gulf founders`
-- Posts and carousels: white pages, Archivo headline, one big number per slide, red only for the key figure.
+- Posts and carousels: pale grey pages with white cards, Inter Tight headline, one big number per slide, violet for the key figure.
 
-**Proposals and slides:** white background, 2 px ink rule under the title, Archivo action titles, Inter body, numbered sections, the mark bottom-right at 20 px.
+**Proposals and slides:** pale grey background, white content cards, Inter Tight action titles, Inter body, violet numbered pills for sections, the mark bottom-right at 20 px.
 
 ---
 
 ## 8. Do's and don'ts
 
 **Do**
-- Keep pages mostly black and white; let red point at one thing per view.
+- Keep pages light: grey canvas, white cards, ink type. Orange is for the main button; violet is the brand.
 - Lead with a number wherever you can back it up.
-- Use rules and whitespace instead of boxes, shadows and cards.
+- Draw your own mockups and tiles instead of using stock images or other brands' logos.
 
 **Don't**
-- Use red for body text or long passages.
-- Add a second accent colour, gradients, drop shadows or rounded corners.
+- Put small white text on the soft orange, sun or sky colours.
+- Add more accent colours, heavy gradients or hard shadows.
 - Mix in other fonts.
 - Publish an example or unverified number.
 
@@ -180,9 +184,10 @@ Book a call: [Calendly link]
 ### Quick reference
 
 ```
-Colours  Ink #0A0A0A · Paper #FFFFFF · Stone #F2F0EB · Signal Red #D42E12 · Graphite #5C5C5C
-Fonts    Archivo 800/900 (display) · Inter 400–700 (body)
-Logo     "Raghda Ali" + red square full stop · min 96 px
+Colours  Canvas #F4F4F6 · Card #FFFFFF · Ink #0B0B0F · Violet #6A4AF0 · Signal Orange #D2401A
+         Violet Soft #8B70FF · Orange Soft #FF6A3D · Sun #FFD43B · Sky #29C1EE · Slate #5E5E69
+Fonts    Inter Tight 600 (headlines) · Inter 400–600 (body)
+Logo     "Raghda Ali" + orange square · mark = violet tile with white R
 Tagline  Finance that runs. So you can build.
 Voice    direct, exact, calm
 ```
